@@ -1,0 +1,6 @@
+{
+  "name": "Student Grade Registry",
+  "description": "Security-hardened Student Grade Management System with Java Swing source architecture, role-based access control, validated grade computation, and audit logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
